@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "DMI HARMONIE",
-    "updatedAt": "2026-11-29 11:46 UTC",
+    "updatedAt": "2026-11-29 20:22 UTC",
     "location": "TASIILAQ",
     "model": "harmonie_ig_sf",
     "forecastInfo": "Now-felt manglet i DMI; beholdt siste gyldige datasett",
@@ -11,7 +11,7 @@
     "stale": true,
     "dataQuality": "stale",
     "alertConfidence": "low",
-    "lastSuccessfulUpdateAgeHours": 8.83
+    "lastSuccessfulUpdateAgeHours": 17.43
   },
   "inputs": {
     "icePressure": 999.5,
@@ -188,7 +188,7 @@
     "dataQualityLabel": "STALE",
     "alertConfidence": "low",
     "alertConfidenceLabel": "LOW",
-    "lastSuccessfulUpdateAgeHours": 8.83,
+    "lastSuccessfulUpdateAgeHours": 17.43,
     "usedFallbackNowInstance": null,
     "nowDataAvailable": false
   },
