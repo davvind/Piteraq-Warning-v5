@@ -1,17 +1,17 @@
 {
   "meta": {
     "source": "DMI HARMONIE",
-    "updatedAt": "2026-11-29 02:56 UTC",
+    "updatedAt": "2026-11-29 11:46 UTC",
     "location": "TASIILAQ",
     "model": "harmonie_ig_sf",
-    "forecastInfo": "Latest available forecast step",
+    "forecastInfo": "Now-felt manglet i DMI; beholdt siste gyldige datasett",
     "instanceId": "2026-11-28T210000Z",
     "lastSuccessfulUpdate": "2026-11-29 02:56 UTC",
-    "lastAttemptFailed": null,
-    "stale": false,
-    "dataQuality": "degraded",
-    "alertConfidence": "medium",
-    "lastSuccessfulUpdateAgeHours": 0.0
+    "lastAttemptFailed": "missing_now_fields",
+    "stale": true,
+    "dataQuality": "stale",
+    "alertConfidence": "low",
+    "lastSuccessfulUpdateAgeHours": 8.83
   },
   "inputs": {
     "icePressure": 999.5,
@@ -142,7 +142,7 @@
     "lpOffsetHpa": -0.2,
     "lpDistanceKm": 91.3,
     "accUncertain": true,
-    "trendDataStatus": "partial",
+    "trendDataStatus": "stale: missing_now_fields",
     "trendGapHours6": 5.0,
     "trendGapHours12": null,
     "qualityFlags": [
@@ -152,11 +152,13 @@
       "missing_coast_gate",
       "missing_gate_east",
       "missing_gate_mid",
+      "missing_now_fields",
       "missing_sea_temperature_partial",
       "missing_ventil_index",
       "partial_point_fetch_errors",
       "partial_trend_window",
-      "sea_min_motion_high"
+      "sea_min_motion_high",
+      "stale_due_to_failed_update"
     ],
     "selectedTimes": {
       "now": {
@@ -175,24 +177,24 @@
     "usedIceCloudPoints": 3,
     "usedSeaPressurePoints": 3,
     "usedSeaTempPoints": 3,
-    "loadQualityScore": 98,
-    "loadQualityLevel": "HIGH",
-    "loadQualityColor": "GRN",
-    "hazardQualityScore": 58,
-    "hazardQualityLevel": "MED",
-    "hazardQualityColor": "YEL",
-    "dataStatusLabel": "DEGRADED",
-    "dataQuality": "degraded",
-    "dataQualityLabel": "DEGRADED",
-    "alertConfidence": "medium",
-    "alertConfidenceLabel": "MEDIUM",
-    "lastSuccessfulUpdateAgeHours": 0.0,
+    "loadQualityScore": 78,
+    "loadQualityLevel": "MED",
+    "loadQualityColor": "YEL",
+    "hazardQualityScore": 35,
+    "hazardQualityLevel": "LOW",
+    "hazardQualityColor": "ORG",
+    "dataStatusLabel": "STALE",
+    "dataQuality": "stale",
+    "dataQualityLabel": "STALE",
+    "alertConfidence": "low",
+    "alertConfidenceLabel": "LOW",
+    "lastSuccessfulUpdateAgeHours": 8.83,
     "usedFallbackNowInstance": null,
-    "nowDataAvailable": true
+    "nowDataAvailable": false
   },
   "output": {
     "level": "GRN",
-    "phase": "PITERAQ LOW",
-    "message": "GRN20 LOADLOW PITGRN H24-48T RES45 TRG9 CPL48 GR21.1 LPV-92W LPD92 VG? CG? LQ:H HQ:M DQ:DEGRADED AC:M"
+    "phase": "STALE (PITERAQ LOW)",
+    "message": "GRN20 LOADLOW PITGRN H24-48T RES45 TRG9 CPL48 GR21.1 LPV-92W LPD92 VG? CG? LQ:M HQ:L DQ:STALE AC:L"
   }
 }
